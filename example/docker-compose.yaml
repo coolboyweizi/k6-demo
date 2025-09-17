@@ -1,0 +1,6 @@
+services:
+  demo:
+    container_name: flask-demo
+    image: flask-demo
+    build: ./
+    network_mode: host
